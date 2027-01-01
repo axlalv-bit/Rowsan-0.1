@@ -1,0 +1,1 @@
+{"functions":{"source":"reservas/functions"},"firestore":{"rules":"reservas/firestore.rules"},"hosting":{"public":".","ignore":["firebase.json","**/.*","**/node_modules/**","reservas/functions/**"]}}
